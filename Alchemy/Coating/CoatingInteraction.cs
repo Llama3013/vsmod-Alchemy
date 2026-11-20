@@ -13,6 +13,7 @@ namespace Alchemy
     {
         private static readonly Dictionary<long, long> holdStartMs = [];
         private static readonly HashSet<long> notifiedEntities = [];
+        private static readonly HashSet<long> animatingEntities = [];
 
         public static void HandleIdle(
             ItemSlot coatSlot,
@@ -42,34 +43,35 @@ namespace Alchemy
             HandleServerCoating(coatSlot, byEntity, potionId, potencyMul, durationMul, eligible, itemCode, consumeSource);
         }
 
+        // Since 1.23 the "eat" animation repeats until stopped, so it's stopped once coating ends.
         private static void HandleClientAnimation(EntityAgent byEntity, string potionId, bool eligible)
         {
-            if (!eligible)
-                return;
+            if (eligible && CanCoatMainHand(byEntity, potionId))
+            {
+                byEntity.AnimManager?.StartAnimation("eat");
+                animatingEntities.Add(byEntity.EntityId);
+            }
+            else if (animatingEntities.Remove(byEntity.EntityId))
+            {
+                byEntity.AnimManager?.StopAnimation("eat");
+            }
+        }
 
+        private static bool CanCoatMainHand(EntityAgent byEntity, string potionId)
+        {
             ItemSlot mainSlot = byEntity.RightHandItemSlot;
             if (mainSlot?.Itemstack == null || string.IsNullOrEmpty(potionId) || !PotionConsumableLogic.IsCoatingAllowed(potionId))
-                return;
+                return false;
 
             CollectibleObject col = mainSlot.Itemstack.Collectible;
-            bool isProjectile = CoatingPolicy.IsCoatableProjectile(col);
+            if (CoatingPolicy.IsCoatableProjectile(col))
+                return !CoatedEffects.HasProjectileCoat(mainSlot.Itemstack);
 
-            if (!isProjectile && !CoatingPolicy.IsCoatableWeapon(col))
-                return;
+            if (!CoatingPolicy.IsCoatableWeapon(col))
+                return false;
 
-            bool coatable;
-            if (isProjectile)
-            {
-                coatable = !CoatedEffects.HasProjectileCoat(mainSlot.Itemstack);
-            }
-            else
-            {
-                CoatedEffects.ReadWeaponCoat(mainSlot.Itemstack, out _, out _, out _, out int charges);
-                coatable = charges < AlchemyConfig.Loaded.WeaponCoatCharges;
-            }
-
-            if (coatable)
-                byEntity.AnimManager?.StartAnimation("eat");
+            CoatedEffects.ReadWeaponCoat(mainSlot.Itemstack, out _, out _, out _, out int charges);
+            return charges < AlchemyConfig.Loaded.WeaponCoatCharges;
         }
 
         private static void HandleServerCoating(

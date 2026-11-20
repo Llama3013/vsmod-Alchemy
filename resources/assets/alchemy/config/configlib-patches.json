@@ -3487,12 +3487,12 @@
         "comment": "alchemy:CoatableWeaponTags-Comment",
         "default": "weapon-melee"
       },
-      "COATABLEPROJECTILESCODES": {
-        "name": "CoatableProjectilesCodes",
-        "ingui": "alchemy:CoatableProjectilesCodes",
+      "COATABLEPROJECTILETAGS": {
+        "name": "CoatableProjectileTags",
+        "ingui": "alchemy:CoatableProjectileTags",
         "weight": 25.4,
-        "comment": "alchemy:CoatableProjectilesCodes-Comment",
-        "default": "*arrow*"
+        "comment": "alchemy:CoatableProjectileTags-Comment",
+        "default": "arrow"
       },
       "ARCHERPOTIONGROUP": {
         "name": "ArcherPotionGroup",

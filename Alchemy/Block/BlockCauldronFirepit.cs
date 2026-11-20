@@ -900,6 +900,7 @@ namespace Alchemy
                 BlockEntity be = world.BlockAccessor.GetBlockEntity(pos);
                 if (be is BlockEntityCauldronFirepit firepit)
                 {
+                    firepit.OnConstructionCompleted();
                     firepit.Inventory[0].Itemstack = new ItemStack(obj, 4);
                     firepit.EnsureCauldronInSlot();
                 }

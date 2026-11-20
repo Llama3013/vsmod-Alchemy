@@ -2,7 +2,6 @@ using System;
 using System.Linq;
 using Vintagestory.API.Common;
 using Vintagestory.API.Datastructures;
-using Vintagestory.API.Util;
 
 #pragma warning disable IDE0130 // Namespace does not match folder structure
 namespace Alchemy
@@ -11,9 +10,8 @@ namespace Alchemy
     public static class CoatingPolicy
     {
         private static ICoreAPI api;
-        private static TagSet coatableWeaponTagSet;
-        private static bool coatableWeaponTagSetBuilt;
-        private static string[] coatableProjectileCodes;
+        private static TagSet? coatableWeaponTagSet;
+        private static TagSet? coatableProjectileTagSet;
 
         // Also runs per world, so a new world never reuses the last one's tag ids.
         public static void Init(ICoreAPI coreApi)
@@ -24,39 +22,33 @@ namespace Alchemy
 
         public static void InvalidateCaches()
         {
-            coatableWeaponTagSetBuilt = false;
-            coatableProjectileCodes = null;
+            coatableWeaponTagSet = null;
+            coatableProjectileTagSet = null;
         }
 
-        // Weapons are matched by vanilla item/block tags
-        // (default "weapon-melee"), since arrows have no reliable tag as of
-        // VS 1.22.7 they're matched by wildcard item code instead (default "*arrow*").
+        // Both are matched by vanilla item/block tags: weapons default to "weapon-melee" and
+        // projectiles to "arrow" (vanilla arrows are tagged since VS 1.23). An empty list matches nothing.
         public static bool IsCoatableWeapon(CollectibleObject col) =>
-            col?.Tags != null
-            && TryGetCoatableWeaponTagSet(out TagSet tagSet)
-            && col.Tags.Overlaps(tagSet);
+            HasAnyTag(col, ref coatableWeaponTagSet, AlchemyConfig.Loaded.CoatableWeaponTags);
 
-        private static bool TryGetCoatableWeaponTagSet(out TagSet tagSet)
-        {
-            if (!coatableWeaponTagSetBuilt && api != null)
-            {
-                api.CollectibleTagRegistry.TryCreateTagSetAndLogIssues(
-                    out coatableWeaponTagSet,
-                    (ReadOnlySpan<string>)SplitList(AlchemyConfig.Loaded.CoatableWeaponTags)
-                );
-                coatableWeaponTagSetBuilt = true;
-            }
-            tagSet = coatableWeaponTagSet;
-            return coatableWeaponTagSetBuilt;
-        }
+        public static bool IsCoatableProjectile(CollectibleObject col) =>
+            HasAnyTag(col, ref coatableProjectileTagSet, AlchemyConfig.Loaded.CoatableProjectileTags);
 
-        public static bool IsCoatableProjectile(CollectibleObject col)
+        private static bool HasAnyTag(CollectibleObject col, ref TagSet? cached, string tagList)
         {
-            if (col?.Code == null)
+            if (col?.Tags == null || api == null)
                 return false;
 
-            string[] codes = coatableProjectileCodes ??= SplitList(AlchemyConfig.Loaded.CoatableProjectilesCodes);
-            return codes.Length > 0 && WildcardUtil.Match(codes, col.Code.ToString());
+            if (cached == null)
+            {
+                api.CollectibleTagRegistry.TryCreateTagSetAndLogIssues(
+                    out TagSet built,
+                    (ReadOnlySpan<string>)SplitList(tagList)
+                );
+                cached = built;
+            }
+
+            return col.Tags.Overlaps(cached.Value);
         }
 
         private static string[] SplitList(string list) =>
