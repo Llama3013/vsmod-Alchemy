@@ -33,6 +33,7 @@
   "potion-health-effect": "{0} health",
   "potion-single-health-effect": "one time of {0} health",
   "potion-duration": "and lasts for {0} seconds",
+  "potion-duration-calendar": "and lasts for {0} (in-game)",
   "potion-tick-duration": "every {0} seconds",
   "potion-side-effects-header": "Side effects when drank: ",
   "potion-side-damage-effect": "{0} damage taken",

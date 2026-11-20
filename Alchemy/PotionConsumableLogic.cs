@@ -577,9 +577,22 @@ namespace Alchemy
             if (ctx.TickSec != 0)
                 dsc.AppendLine(Lang.Get("alchemy:potion-tick-duration", ctx.TickSec));
             if (ctx.IsEndless)
-                dsc.AppendLine(Lang.Get("effectlib:duration-endless"));
+                dsc.AppendLine(
+                    Lang.Get(ctx.KeepOnDeath ? "effectlib:duration-permanent" : "effectlib:duration-endless")
+                );
             else if (ctx.Duration != 0)
-                dsc.AppendLine(Lang.Get("alchemy:potion-duration", ctx.Duration));
+            {
+                dsc.AppendLine(
+                    ctx.IsCalendar
+                        ? Lang.Get(
+                            "alchemy:potion-duration-calendar",
+                            CalendarTime.Describe(ctx.CalendarHours, ctx.CalendarUnit)
+                        )
+                        : Lang.Get("alchemy:potion-duration", ctx.Duration)
+                );
+                if (ctx.KeepOnDeath)
+                    dsc.AppendLine(Lang.Get("effectlib:keep-on-death"));
+            }
 
             (float sideDamage, float sideIntox, float sidePsych, float sideSatLoss) =
                 GetDrinkingSideEffectTotals(potionId, potencyMul);
