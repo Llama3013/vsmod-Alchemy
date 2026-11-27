@@ -206,7 +206,12 @@ namespace Alchemy
             if (entity == null || !entity.Alive)
                 return;
 
-            PotionConsumableLogic.ApplySideEffects(entity, potionId, multiplier);
+            PotionConsumableLogic.ApplySideEffects(
+                entity,
+                potionId,
+                multiplier,
+                PotionTierEffects.TierOf(source)
+            );
             EntityEffects.Apply(
                 potionId,
                 entity,

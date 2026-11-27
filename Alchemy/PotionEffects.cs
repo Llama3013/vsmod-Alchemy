@@ -11,7 +11,15 @@ namespace Alchemy
         public const string Domain = "alchemy";
 
         private static void Register(string potionId, EffectBuilder builder) =>
-            EffectRegistry.Register(potionId, builder, Domain);
+            EffectRegistry.Register(
+                potionId,
+                ctx =>
+                {
+                    builder(ctx);
+                    PotionTierEffects.Apply(ctx);
+                },
+                Domain
+            );
 
         public static void RegisterAll()
         {

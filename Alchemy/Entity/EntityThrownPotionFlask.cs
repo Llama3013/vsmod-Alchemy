@@ -274,9 +274,10 @@ namespace Alchemy
 
             float multiplier = AlchemyConfig.Loaded.ThrowableFlaskEffectMultiplier * potencyMul;
             string displayName = ResolveDisplayName(contentStack);
+            AssetLocation source = contentStack.Collectible.Code;
 
             foreach (Entity entity in targets)
-                CoatedEffects.Apply(potionId, entity, multiplier, displayName, null, durationMul);
+                CoatedEffects.Apply(potionId, entity, multiplier, displayName, source, durationMul);
         }
 
         private Entity[] GetSplashTargets()

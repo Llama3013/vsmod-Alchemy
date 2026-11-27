@@ -528,6 +528,534 @@
           "max": 20.0
         }
       },
+      "WEAKTIERWALKSPEED": {
+        "name": "WeakTierWalkSpeed",
+        "ingui": "alchemy:WeakTierWalkSpeed",
+        "weight": 47.801,
+        "comment": "alchemy:WeakTierWalkSpeed-Comment",
+        "default": 0.0,
+        "range": { "min": -5.0, "max": 10.0 }
+      },
+      "WEAKTIERMELEEDAMAGE": {
+        "name": "WeakTierMeleeDamage",
+        "ingui": "alchemy:WeakTierMeleeDamage",
+        "weight": 47.802,
+        "comment": "alchemy:WeakTierMeleeDamage-Comment",
+        "default": 0.0,
+        "range": { "min": -5.0, "max": 10.0 }
+      },
+      "WEAKTIERRANGEDACCURACY": {
+        "name": "WeakTierRangedAccuracy",
+        "ingui": "alchemy:WeakTierRangedAccuracy",
+        "weight": 47.803,
+        "comment": "alchemy:WeakTierRangedAccuracy-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "WEAKTIERRANGEDDAMAGE": {
+        "name": "WeakTierRangedDamage",
+        "ingui": "alchemy:WeakTierRangedDamage",
+        "weight": 47.804,
+        "comment": "alchemy:WeakTierRangedDamage-Comment",
+        "default": 0.0,
+        "range": { "min": -5.0, "max": 10.0 }
+      },
+      "WEAKTIERRANGEDSPEED": {
+        "name": "WeakTierRangedSpeed",
+        "ingui": "alchemy:WeakTierRangedSpeed",
+        "weight": 47.805,
+        "comment": "alchemy:WeakTierRangedSpeed-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "WEAKTIERHEALINGEFFECTIVENESS": {
+        "name": "WeakTierHealingEffectiveness",
+        "ingui": "alchemy:WeakTierHealingEffectiveness",
+        "weight": 47.806,
+        "comment": "alchemy:WeakTierHealingEffectiveness-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "WEAKTIERHUNGERRATE": {
+        "name": "WeakTierHungerRate",
+        "ingui": "alchemy:WeakTierHungerRate",
+        "weight": 47.807,
+        "comment": "alchemy:WeakTierHungerRate-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 1.0 }
+      },
+      "WEAKTIERANIMALLOOTDROP": {
+        "name": "WeakTierAnimalLootDrop",
+        "ingui": "alchemy:WeakTierAnimalLootDrop",
+        "weight": 47.808,
+        "comment": "alchemy:WeakTierAnimalLootDrop-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "WEAKTIERANIMALSEEKINGRANGE": {
+        "name": "WeakTierAnimalSeekingRange",
+        "ingui": "alchemy:WeakTierAnimalSeekingRange",
+        "weight": 47.809,
+        "comment": "alchemy:WeakTierAnimalSeekingRange-Comment",
+        "default": 0.0,
+        "range": { "min": -5.0, "max": 10.0 }
+      },
+      "WEAKTIERFORAGEDROP": {
+        "name": "WeakTierForageDrop",
+        "ingui": "alchemy:WeakTierForageDrop",
+        "weight": 47.810,
+        "comment": "alchemy:WeakTierForageDrop-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "WEAKTIERWILDCROPDROP": {
+        "name": "WeakTierWildCropDrop",
+        "ingui": "alchemy:WeakTierWildCropDrop",
+        "weight": 47.811,
+        "comment": "alchemy:WeakTierWildCropDrop-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "WEAKTIERGEARDROP": {
+        "name": "WeakTierGearDrop",
+        "ingui": "alchemy:WeakTierGearDrop",
+        "weight": 47.812,
+        "comment": "alchemy:WeakTierGearDrop-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "WEAKTIERVESSELCONTENTSDROP": {
+        "name": "WeakTierVesselContentsDrop",
+        "ingui": "alchemy:WeakTierVesselContentsDrop",
+        "weight": 47.813,
+        "comment": "alchemy:WeakTierVesselContentsDrop-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "WEAKTIERMININGSPEED": {
+        "name": "WeakTierMiningSpeed",
+        "ingui": "alchemy:WeakTierMiningSpeed",
+        "weight": 47.814,
+        "comment": "alchemy:WeakTierMiningSpeed-Comment",
+        "default": 0.0,
+        "range": { "min": -5.0, "max": 10.0 }
+      },
+      "WEAKTIEROREDROP": {
+        "name": "WeakTierOreDrop",
+        "ingui": "alchemy:WeakTierOreDrop",
+        "weight": 47.815,
+        "comment": "alchemy:WeakTierOreDrop-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "WEAKTIERMAXHEALTH": {
+        "name": "WeakTierMaxHealth",
+        "ingui": "alchemy:WeakTierMaxHealth",
+        "weight": 47.816,
+        "comment": "alchemy:WeakTierMaxHealth-Comment",
+        "default": 0.0,
+        "range": { "min": -5.0, "max": 10.0 }
+      },
+      "WEAKTIERHEALTH": {
+        "name": "WeakTierHealth",
+        "ingui": "alchemy:WeakTierHealth",
+        "weight": 47.817,
+        "comment": "alchemy:WeakTierHealth-Comment",
+        "default": 0.0,
+        "range": { "min": -20.0, "max": 20.0 }
+      },
+      "WEAKTIERHEALTHTICKSEC": {
+        "name": "WeakTierHealthTickSec",
+        "ingui": "alchemy:WeakTierHealthTickSec",
+        "weight": 47.818,
+        "comment": "alchemy:WeakTierHealthTickSec-Comment",
+        "default": 0.0,
+        "range": { "min": 0.0, "max": 300.0 }
+      },
+      "WEAKTIERDRINKINGDAMAGE": {
+        "name": "WeakTierDrinkingDamage",
+        "ingui": "alchemy:WeakTierDrinkingDamage",
+        "weight": 47.819,
+        "comment": "alchemy:WeakTierDrinkingDamage-Comment",
+        "default": 0.0,
+        "range": { "min": -20.0, "max": 20.0 }
+      },
+      "WEAKTIERDRINKINGINTOXICATION": {
+        "name": "WeakTierDrinkingIntoxication",
+        "ingui": "alchemy:WeakTierDrinkingIntoxication",
+        "weight": 47.820,
+        "comment": "alchemy:WeakTierDrinkingIntoxication-Comment",
+        "default": 0.0,
+        "range": { "min": -1.1, "max": 1.1 }
+      },
+      "WEAKTIERDRINKINGPSYCHEDELIC": {
+        "name": "WeakTierDrinkingPsychedelic",
+        "ingui": "alchemy:WeakTierDrinkingPsychedelic",
+        "weight": 47.821,
+        "comment": "alchemy:WeakTierDrinkingPsychedelic-Comment",
+        "default": 0.0,
+        "range": { "min": -2.0, "max": 2.0 }
+      },
+      "WEAKTIERDRINKINGSATURATIONLOSS": {
+        "name": "WeakTierDrinkingSaturationLoss",
+        "ingui": "alchemy:WeakTierDrinkingSaturationLoss",
+        "weight": 47.822,
+        "comment": "alchemy:WeakTierDrinkingSaturationLoss-Comment",
+        "default": 0.0,
+        "range": { "min": -1500.0, "max": 1500.0 }
+      },
+      "MEDIUMTIERWALKSPEED": {
+        "name": "MediumTierWalkSpeed",
+        "ingui": "alchemy:MediumTierWalkSpeed",
+        "weight": 47.851,
+        "comment": "alchemy:MediumTierWalkSpeed-Comment",
+        "default": 0.0,
+        "range": { "min": -5.0, "max": 10.0 }
+      },
+      "MEDIUMTIERMELEEDAMAGE": {
+        "name": "MediumTierMeleeDamage",
+        "ingui": "alchemy:MediumTierMeleeDamage",
+        "weight": 47.852,
+        "comment": "alchemy:MediumTierMeleeDamage-Comment",
+        "default": 0.0,
+        "range": { "min": -5.0, "max": 10.0 }
+      },
+      "MEDIUMTIERRANGEDACCURACY": {
+        "name": "MediumTierRangedAccuracy",
+        "ingui": "alchemy:MediumTierRangedAccuracy",
+        "weight": 47.853,
+        "comment": "alchemy:MediumTierRangedAccuracy-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "MEDIUMTIERRANGEDDAMAGE": {
+        "name": "MediumTierRangedDamage",
+        "ingui": "alchemy:MediumTierRangedDamage",
+        "weight": 47.854,
+        "comment": "alchemy:MediumTierRangedDamage-Comment",
+        "default": 0.0,
+        "range": { "min": -5.0, "max": 10.0 }
+      },
+      "MEDIUMTIERRANGEDSPEED": {
+        "name": "MediumTierRangedSpeed",
+        "ingui": "alchemy:MediumTierRangedSpeed",
+        "weight": 47.855,
+        "comment": "alchemy:MediumTierRangedSpeed-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "MEDIUMTIERHEALINGEFFECTIVENESS": {
+        "name": "MediumTierHealingEffectiveness",
+        "ingui": "alchemy:MediumTierHealingEffectiveness",
+        "weight": 47.856,
+        "comment": "alchemy:MediumTierHealingEffectiveness-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "MEDIUMTIERHUNGERRATE": {
+        "name": "MediumTierHungerRate",
+        "ingui": "alchemy:MediumTierHungerRate",
+        "weight": 47.857,
+        "comment": "alchemy:MediumTierHungerRate-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 1.0 }
+      },
+      "MEDIUMTIERANIMALLOOTDROP": {
+        "name": "MediumTierAnimalLootDrop",
+        "ingui": "alchemy:MediumTierAnimalLootDrop",
+        "weight": 47.858,
+        "comment": "alchemy:MediumTierAnimalLootDrop-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "MEDIUMTIERANIMALSEEKINGRANGE": {
+        "name": "MediumTierAnimalSeekingRange",
+        "ingui": "alchemy:MediumTierAnimalSeekingRange",
+        "weight": 47.859,
+        "comment": "alchemy:MediumTierAnimalSeekingRange-Comment",
+        "default": 0.0,
+        "range": { "min": -5.0, "max": 10.0 }
+      },
+      "MEDIUMTIERFORAGEDROP": {
+        "name": "MediumTierForageDrop",
+        "ingui": "alchemy:MediumTierForageDrop",
+        "weight": 47.860,
+        "comment": "alchemy:MediumTierForageDrop-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "MEDIUMTIERWILDCROPDROP": {
+        "name": "MediumTierWildCropDrop",
+        "ingui": "alchemy:MediumTierWildCropDrop",
+        "weight": 47.861,
+        "comment": "alchemy:MediumTierWildCropDrop-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "MEDIUMTIERGEARDROP": {
+        "name": "MediumTierGearDrop",
+        "ingui": "alchemy:MediumTierGearDrop",
+        "weight": 47.862,
+        "comment": "alchemy:MediumTierGearDrop-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "MEDIUMTIERVESSELCONTENTSDROP": {
+        "name": "MediumTierVesselContentsDrop",
+        "ingui": "alchemy:MediumTierVesselContentsDrop",
+        "weight": 47.863,
+        "comment": "alchemy:MediumTierVesselContentsDrop-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "MEDIUMTIERMININGSPEED": {
+        "name": "MediumTierMiningSpeed",
+        "ingui": "alchemy:MediumTierMiningSpeed",
+        "weight": 47.864,
+        "comment": "alchemy:MediumTierMiningSpeed-Comment",
+        "default": 0.0,
+        "range": { "min": -5.0, "max": 10.0 }
+      },
+      "MEDIUMTIEROREDROP": {
+        "name": "MediumTierOreDrop",
+        "ingui": "alchemy:MediumTierOreDrop",
+        "weight": 47.865,
+        "comment": "alchemy:MediumTierOreDrop-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "MEDIUMTIERMAXHEALTH": {
+        "name": "MediumTierMaxHealth",
+        "ingui": "alchemy:MediumTierMaxHealth",
+        "weight": 47.866,
+        "comment": "alchemy:MediumTierMaxHealth-Comment",
+        "default": 0.0,
+        "range": { "min": -5.0, "max": 10.0 }
+      },
+      "MEDIUMTIERHEALTH": {
+        "name": "MediumTierHealth",
+        "ingui": "alchemy:MediumTierHealth",
+        "weight": 47.867,
+        "comment": "alchemy:MediumTierHealth-Comment",
+        "default": 0.0,
+        "range": { "min": -20.0, "max": 20.0 }
+      },
+      "MEDIUMTIERHEALTHTICKSEC": {
+        "name": "MediumTierHealthTickSec",
+        "ingui": "alchemy:MediumTierHealthTickSec",
+        "weight": 47.868,
+        "comment": "alchemy:MediumTierHealthTickSec-Comment",
+        "default": 0.0,
+        "range": { "min": 0.0, "max": 300.0 }
+      },
+      "MEDIUMTIERDRINKINGDAMAGE": {
+        "name": "MediumTierDrinkingDamage",
+        "ingui": "alchemy:MediumTierDrinkingDamage",
+        "weight": 47.869,
+        "comment": "alchemy:MediumTierDrinkingDamage-Comment",
+        "default": 0.0,
+        "range": { "min": -20.0, "max": 20.0 }
+      },
+      "MEDIUMTIERDRINKINGINTOXICATION": {
+        "name": "MediumTierDrinkingIntoxication",
+        "ingui": "alchemy:MediumTierDrinkingIntoxication",
+        "weight": 47.870,
+        "comment": "alchemy:MediumTierDrinkingIntoxication-Comment",
+        "default": 0.0,
+        "range": { "min": -1.1, "max": 1.1 }
+      },
+      "MEDIUMTIERDRINKINGPSYCHEDELIC": {
+        "name": "MediumTierDrinkingPsychedelic",
+        "ingui": "alchemy:MediumTierDrinkingPsychedelic",
+        "weight": 47.871,
+        "comment": "alchemy:MediumTierDrinkingPsychedelic-Comment",
+        "default": 0.0,
+        "range": { "min": -2.0, "max": 2.0 }
+      },
+      "MEDIUMTIERDRINKINGSATURATIONLOSS": {
+        "name": "MediumTierDrinkingSaturationLoss",
+        "ingui": "alchemy:MediumTierDrinkingSaturationLoss",
+        "weight": 47.872,
+        "comment": "alchemy:MediumTierDrinkingSaturationLoss-Comment",
+        "default": 0.0,
+        "range": { "min": -1500.0, "max": 1500.0 }
+      },
+      "STRONGTIERWALKSPEED": {
+        "name": "StrongTierWalkSpeed",
+        "ingui": "alchemy:StrongTierWalkSpeed",
+        "weight": 47.901,
+        "comment": "alchemy:StrongTierWalkSpeed-Comment",
+        "default": 0.0,
+        "range": { "min": -5.0, "max": 10.0 }
+      },
+      "STRONGTIERMELEEDAMAGE": {
+        "name": "StrongTierMeleeDamage",
+        "ingui": "alchemy:StrongTierMeleeDamage",
+        "weight": 47.902,
+        "comment": "alchemy:StrongTierMeleeDamage-Comment",
+        "default": 0.0,
+        "range": { "min": -5.0, "max": 10.0 }
+      },
+      "STRONGTIERRANGEDACCURACY": {
+        "name": "StrongTierRangedAccuracy",
+        "ingui": "alchemy:StrongTierRangedAccuracy",
+        "weight": 47.903,
+        "comment": "alchemy:StrongTierRangedAccuracy-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "STRONGTIERRANGEDDAMAGE": {
+        "name": "StrongTierRangedDamage",
+        "ingui": "alchemy:StrongTierRangedDamage",
+        "weight": 47.904,
+        "comment": "alchemy:StrongTierRangedDamage-Comment",
+        "default": 0.0,
+        "range": { "min": -5.0, "max": 10.0 }
+      },
+      "STRONGTIERRANGEDSPEED": {
+        "name": "StrongTierRangedSpeed",
+        "ingui": "alchemy:StrongTierRangedSpeed",
+        "weight": 47.905,
+        "comment": "alchemy:StrongTierRangedSpeed-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "STRONGTIERHEALINGEFFECTIVENESS": {
+        "name": "StrongTierHealingEffectiveness",
+        "ingui": "alchemy:StrongTierHealingEffectiveness",
+        "weight": 47.906,
+        "comment": "alchemy:StrongTierHealingEffectiveness-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "STRONGTIERHUNGERRATE": {
+        "name": "StrongTierHungerRate",
+        "ingui": "alchemy:StrongTierHungerRate",
+        "weight": 47.907,
+        "comment": "alchemy:StrongTierHungerRate-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 1.0 }
+      },
+      "STRONGTIERANIMALLOOTDROP": {
+        "name": "StrongTierAnimalLootDrop",
+        "ingui": "alchemy:StrongTierAnimalLootDrop",
+        "weight": 47.908,
+        "comment": "alchemy:StrongTierAnimalLootDrop-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "STRONGTIERANIMALSEEKINGRANGE": {
+        "name": "StrongTierAnimalSeekingRange",
+        "ingui": "alchemy:StrongTierAnimalSeekingRange",
+        "weight": 47.909,
+        "comment": "alchemy:StrongTierAnimalSeekingRange-Comment",
+        "default": 0.0,
+        "range": { "min": -5.0, "max": 10.0 }
+      },
+      "STRONGTIERFORAGEDROP": {
+        "name": "StrongTierForageDrop",
+        "ingui": "alchemy:StrongTierForageDrop",
+        "weight": 47.910,
+        "comment": "alchemy:StrongTierForageDrop-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "STRONGTIERWILDCROPDROP": {
+        "name": "StrongTierWildCropDrop",
+        "ingui": "alchemy:StrongTierWildCropDrop",
+        "weight": 47.911,
+        "comment": "alchemy:StrongTierWildCropDrop-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "STRONGTIERGEARDROP": {
+        "name": "StrongTierGearDrop",
+        "ingui": "alchemy:StrongTierGearDrop",
+        "weight": 47.912,
+        "comment": "alchemy:StrongTierGearDrop-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "STRONGTIERVESSELCONTENTSDROP": {
+        "name": "StrongTierVesselContentsDrop",
+        "ingui": "alchemy:StrongTierVesselContentsDrop",
+        "weight": 47.913,
+        "comment": "alchemy:StrongTierVesselContentsDrop-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "STRONGTIERMININGSPEED": {
+        "name": "StrongTierMiningSpeed",
+        "ingui": "alchemy:StrongTierMiningSpeed",
+        "weight": 47.914,
+        "comment": "alchemy:StrongTierMiningSpeed-Comment",
+        "default": 0.0,
+        "range": { "min": -5.0, "max": 10.0 }
+      },
+      "STRONGTIEROREDROP": {
+        "name": "StrongTierOreDrop",
+        "ingui": "alchemy:StrongTierOreDrop",
+        "weight": 47.915,
+        "comment": "alchemy:StrongTierOreDrop-Comment",
+        "default": 0.0,
+        "range": { "min": -1.0, "max": 5.0 }
+      },
+      "STRONGTIERMAXHEALTH": {
+        "name": "StrongTierMaxHealth",
+        "ingui": "alchemy:StrongTierMaxHealth",
+        "weight": 47.916,
+        "comment": "alchemy:StrongTierMaxHealth-Comment",
+        "default": 0.0,
+        "range": { "min": -5.0, "max": 10.0 }
+      },
+      "STRONGTIERHEALTH": {
+        "name": "StrongTierHealth",
+        "ingui": "alchemy:StrongTierHealth",
+        "weight": 47.917,
+        "comment": "alchemy:StrongTierHealth-Comment",
+        "default": 0.0,
+        "range": { "min": -20.0, "max": 20.0 }
+      },
+      "STRONGTIERHEALTHTICKSEC": {
+        "name": "StrongTierHealthTickSec",
+        "ingui": "alchemy:StrongTierHealthTickSec",
+        "weight": 47.918,
+        "comment": "alchemy:StrongTierHealthTickSec-Comment",
+        "default": 0.0,
+        "range": { "min": 0.0, "max": 300.0 }
+      },
+      "STRONGTIERDRINKINGDAMAGE": {
+        "name": "StrongTierDrinkingDamage",
+        "ingui": "alchemy:StrongTierDrinkingDamage",
+        "weight": 47.919,
+        "comment": "alchemy:StrongTierDrinkingDamage-Comment",
+        "default": 0.0,
+        "range": { "min": -20.0, "max": 20.0 }
+      },
+      "STRONGTIERDRINKINGINTOXICATION": {
+        "name": "StrongTierDrinkingIntoxication",
+        "ingui": "alchemy:StrongTierDrinkingIntoxication",
+        "weight": 47.920,
+        "comment": "alchemy:StrongTierDrinkingIntoxication-Comment",
+        "default": 0.0,
+        "range": { "min": -1.1, "max": 1.1 }
+      },
+      "STRONGTIERDRINKINGPSYCHEDELIC": {
+        "name": "StrongTierDrinkingPsychedelic",
+        "ingui": "alchemy:StrongTierDrinkingPsychedelic",
+        "weight": 47.921,
+        "comment": "alchemy:StrongTierDrinkingPsychedelic-Comment",
+        "default": 0.0,
+        "range": { "min": -2.0, "max": 2.0 }
+      },
+      "STRONGTIERDRINKINGSATURATIONLOSS": {
+        "name": "StrongTierDrinkingSaturationLoss",
+        "ingui": "alchemy:StrongTierDrinkingSaturationLoss",
+        "weight": 47.922,
+        "comment": "alchemy:StrongTierDrinkingSaturationLoss-Comment",
+        "default": 0.0,
+        "range": { "min": -1500.0, "max": 1500.0 }
+      },
       "TEMPORALPOTIONSTABILITYGAIN": {
         "name": "StabilityPotionTemporalStabilityGain",
         "ingui": "alchemy:StabilityPotionTemporalStabilityGain",
@@ -5332,8 +5860,11 @@
     {
       "type": "separator",
       "title": "alchemy:DrinkingSideEffects-Config",
-      "weight": 47
+      "weight": 47.3
     },
+    { "type": "separator", "title": "alchemy:WeakTierEffects-Config", "weight": 47.8 },
+    { "type": "separator", "title": "alchemy:MediumTierEffects-Config", "weight": 47.85 },
+    { "type": "separator", "title": "alchemy:StrongTierEffects-Config", "weight": 47.9 },
     { "type": "separator", "title": "alchemy:ArcherExtraEffects-Config", "weight": 48 },
     { "type": "separator", "title": "alchemy:HealingEffectExtraEffects-Config", "weight": 49 },
     { "type": "separator", "title": "alchemy:HungerEnhanceExtraEffects-Config", "weight": 50 },
@@ -5359,6 +5890,7 @@
     { "type": "separator", "title": "alchemy:ShrinkExtraEffects-Config", "weight": 69 },
     { "type": "separator", "title": "alchemy:FallExtraEffects-Config", "weight": 70 },
     { "type": "separator", "title": "alchemy:ClimbExtraEffects-Config", "weight": 71 },
-    { "type": "separator", "title": "alchemy:FlightExtraEffects-Config", "weight": 72 }
+    { "type": "separator", "title": "alchemy:FlightExtraEffects-Config", "weight": 72 },
+    { "type": "separator", "title": "alchemy:PotionRefresh-Config", "weight": 73 }
   ]
 }
