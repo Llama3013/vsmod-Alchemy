@@ -147,30 +147,37 @@ namespace Alchemy
             float intox,
             float psych,
             float satLoss
-        ) GetDrinkingSideEffectTotals(string potionId, float strengthMul)
+        ) GetDrinkingSideEffectTotals(string potionId, float strengthMul, string tier = null)
         {
             AlchemyConfig cfg = AlchemyConfig.Loaded;
 
             (float damage, float intox, float psych, float satLoss) =
                 PotionDefinitions.DrinkingSideEffects(potionId);
+            (float tierDamage, float tierIntox, float tierPsych, float tierSatLoss) =
+                PotionTierEffects.DrinkingSideEffects(IsCodeOwned(potionId) ? tier : null);
 
             float mul = AlchemyConfig.Loaded.SideEffectStrengthMultiplier ? strengthMul : 1f;
-            float totalIntoxChange = cfg.DrinkingPotionIntoxicationAmount + intox * mul;
-            float totalPsychChange = cfg.DrinkingPotionPsychedelicAmount + psych * mul;
-            float totalSatChange = cfg.DrinkingPotionSaturationLossAmount + satLoss * mul;
-            float totalHealthChange = cfg.DrinkingPotionDamageAmount + damage * mul;
+            float totalIntoxChange = cfg.DrinkingPotionIntoxicationAmount + tierIntox + intox * mul;
+            float totalPsychChange = cfg.DrinkingPotionPsychedelicAmount + tierPsych + psych * mul;
+            float totalSatChange = cfg.DrinkingPotionSaturationLossAmount + tierSatLoss + satLoss * mul;
+            float totalHealthChange = cfg.DrinkingPotionDamageAmount + tierDamage + damage * mul;
 
             return (totalHealthChange, totalIntoxChange, totalPsychChange, totalSatChange);
         }
 
-        internal static void ApplySideEffects(Entity entity, string potionId, float strengthMul)
+        internal static void ApplySideEffects(
+            Entity entity,
+            string potionId,
+            float strengthMul,
+            string tier = null
+        )
         {
             (
                 float totalHealthChange,
                 float totalIntoxChange,
                 float totalPsychChange,
                 float totalSatChange
-            ) = GetDrinkingSideEffectTotals(potionId, strengthMul);
+            ) = GetDrinkingSideEffectTotals(potionId, strengthMul, tier);
 
             if (entity is EntityPlayer playerEntity)
             {
@@ -343,7 +350,7 @@ namespace Alchemy
             if (!behavior.Manager.TryApply(potionId, ctx, displayName))
                 return false;
 
-            ApplySideEffects(playerEntity, potionId, ctx.PotencyMul);
+            ApplySideEffects(playerEntity, potionId, ctx.PotencyMul, PotionTierEffects.TierOf(ctx.Source));
 
             EffectLang.Send(
                 serverPlayer,
@@ -360,10 +367,11 @@ namespace Alchemy
             StringBuilder dsc,
             string potionId,
             float potencyMul,
-            float durationMul
+            float durationMul,
+            AssetLocation source = null
         )
         {
-            EffectContext ctx = EffectRegistry.Build(potionId, potencyMul, null, durationMul);
+            EffectContext ctx = EffectRegistry.Build(potionId, potencyMul, source, durationMul);
             if (ctx == null)
                 return;
 
@@ -595,7 +603,7 @@ namespace Alchemy
             }
 
             (float sideDamage, float sideIntox, float sidePsych, float sideSatLoss) =
-                GetDrinkingSideEffectTotals(potionId, potencyMul);
+                GetDrinkingSideEffectTotals(potionId, potencyMul, PotionTierEffects.TierOf(source));
             if (
                 Math.Abs(sideDamage) > float.Epsilon
                 || Math.Abs(sideIntox) > float.Epsilon

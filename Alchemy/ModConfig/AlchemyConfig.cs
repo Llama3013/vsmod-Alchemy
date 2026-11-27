@@ -461,6 +461,79 @@ namespace Alchemy
         public float DrinkingPotionSaturationLossAmount { get; set; } = 0f;
         public float DrinkingPotionDamageAmount { get; set; } = 0f;
 
+        // Tier blanket effects (all built-in potions of that tier, not scaled by strength)
+        // Weak
+        public float WeakTierWalkSpeed { get; set; } = 0f;
+        public float WeakTierMeleeDamage { get; set; } = 0f;
+        public float WeakTierRangedAccuracy { get; set; } = 0f;
+        public float WeakTierRangedDamage { get; set; } = 0f;
+        public float WeakTierRangedSpeed { get; set; } = 0f;
+        public float WeakTierHealingEffectiveness { get; set; } = 0f;
+        public float WeakTierHungerRate { get; set; } = 0f;
+        public float WeakTierAnimalLootDrop { get; set; } = 0f;
+        public float WeakTierAnimalSeekingRange { get; set; } = 0f;
+        public float WeakTierForageDrop { get; set; } = 0f;
+        public float WeakTierWildCropDrop { get; set; } = 0f;
+        public float WeakTierGearDrop { get; set; } = 0f;
+        public float WeakTierVesselContentsDrop { get; set; } = 0f;
+        public float WeakTierMiningSpeed { get; set; } = 0f;
+        public float WeakTierOreDrop { get; set; } = 0f;
+        public float WeakTierMaxHealth { get; set; } = 0f;
+        public float WeakTierHealth { get; set; } = 0f;
+        public float WeakTierHealthTickSec { get; set; } = 0f;
+        public float WeakTierDrinkingDamage { get; set; } = 0f;
+        public float WeakTierDrinkingIntoxication { get; set; } = 0f;
+        public float WeakTierDrinkingPsychedelic { get; set; } = 0f;
+        public float WeakTierDrinkingSaturationLoss { get; set; } = 0f;
+
+        // Medium
+        public float MediumTierWalkSpeed { get; set; } = 0f;
+        public float MediumTierMeleeDamage { get; set; } = 0f;
+        public float MediumTierRangedAccuracy { get; set; } = 0f;
+        public float MediumTierRangedDamage { get; set; } = 0f;
+        public float MediumTierRangedSpeed { get; set; } = 0f;
+        public float MediumTierHealingEffectiveness { get; set; } = 0f;
+        public float MediumTierHungerRate { get; set; } = 0f;
+        public float MediumTierAnimalLootDrop { get; set; } = 0f;
+        public float MediumTierAnimalSeekingRange { get; set; } = 0f;
+        public float MediumTierForageDrop { get; set; } = 0f;
+        public float MediumTierWildCropDrop { get; set; } = 0f;
+        public float MediumTierGearDrop { get; set; } = 0f;
+        public float MediumTierVesselContentsDrop { get; set; } = 0f;
+        public float MediumTierMiningSpeed { get; set; } = 0f;
+        public float MediumTierOreDrop { get; set; } = 0f;
+        public float MediumTierMaxHealth { get; set; } = 0f;
+        public float MediumTierHealth { get; set; } = 0f;
+        public float MediumTierHealthTickSec { get; set; } = 0f;
+        public float MediumTierDrinkingDamage { get; set; } = 0f;
+        public float MediumTierDrinkingIntoxication { get; set; } = 0f;
+        public float MediumTierDrinkingPsychedelic { get; set; } = 0f;
+        public float MediumTierDrinkingSaturationLoss { get; set; } = 0f;
+
+        // Strong
+        public float StrongTierWalkSpeed { get; set; } = 0f;
+        public float StrongTierMeleeDamage { get; set; } = 0f;
+        public float StrongTierRangedAccuracy { get; set; } = 0f;
+        public float StrongTierRangedDamage { get; set; } = 0f;
+        public float StrongTierRangedSpeed { get; set; } = 0f;
+        public float StrongTierHealingEffectiveness { get; set; } = 0f;
+        public float StrongTierHungerRate { get; set; } = 0f;
+        public float StrongTierAnimalLootDrop { get; set; } = 0f;
+        public float StrongTierAnimalSeekingRange { get; set; } = 0f;
+        public float StrongTierForageDrop { get; set; } = 0f;
+        public float StrongTierWildCropDrop { get; set; } = 0f;
+        public float StrongTierGearDrop { get; set; } = 0f;
+        public float StrongTierVesselContentsDrop { get; set; } = 0f;
+        public float StrongTierMiningSpeed { get; set; } = 0f;
+        public float StrongTierOreDrop { get; set; } = 0f;
+        public float StrongTierMaxHealth { get; set; } = 0f;
+        public float StrongTierHealth { get; set; } = 0f;
+        public float StrongTierHealthTickSec { get; set; } = 0f;
+        public float StrongTierDrinkingDamage { get; set; } = 0f;
+        public float StrongTierDrinkingIntoxication { get; set; } = 0f;
+        public float StrongTierDrinkingPsychedelic { get; set; } = 0f;
+        public float StrongTierDrinkingSaturationLoss { get; set; } = 0f;
+
         // Archer
         public float ArcherPotionWalkSpeed { get; set; } = 0f;
         public float ArcherPotionMeleeDamage { get; set; } = 0f;

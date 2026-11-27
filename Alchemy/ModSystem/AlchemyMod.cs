@@ -42,6 +42,7 @@ namespace Alchemy
             RegisterEffectsOnce(api.Logger);
 
             CoatingPolicy.Init(api);
+            PotionTierEffects.Init(api);
             CombatOverhaulCompat.Init(api);
 
             api.Network

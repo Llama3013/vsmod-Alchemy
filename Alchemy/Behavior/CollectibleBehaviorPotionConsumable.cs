@@ -69,7 +69,7 @@ namespace Alchemy
         )
         {
             if (TryResolveEffect(slot, null, out string potionId, out float potencyMul, out float durationMul))
-                PotionConsumableLogic.AppendPotionTooltip(dsc, potionId, potencyMul, durationMul);
+                PotionConsumableLogic.AppendPotionTooltip(dsc, potionId, potencyMul, durationMul, GetEffectSource(slot));
         }
     }
 }
