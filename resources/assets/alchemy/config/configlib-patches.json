@@ -1097,7 +1097,7 @@
         "default": 0.5,
         "range": {
           "min": 0.05,
-          "max": 4.0
+          "max": 50.0
         }
       },
       "GROWSHRINKMAXHEIGHT": {
@@ -1107,8 +1107,8 @@
         "comment": "alchemy:GrowShrinkMaxHeight-Comment",
         "default": 4.0,
         "range": {
-          "min": 0.5,
-          "max": 20.0
+          "min": 0.05,
+          "max": 50.0
         }
       },
       "FALLPOTIONDAMAGEREDUCTION": {
