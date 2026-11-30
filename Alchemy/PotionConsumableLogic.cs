@@ -181,12 +181,17 @@ namespace Alchemy
 
             if (entity is EntityPlayer playerEntity)
             {
+                bool uncapped = entity.Api.ModLoader.IsModEnabled("slowtox");
                 if (Math.Abs(totalIntoxChange) > float.Epsilon)
                 {
                     float current = playerEntity.WatchedAttributes.GetFloat("intoxication");
                     playerEntity.WatchedAttributes.SetFloat(
                         "intoxication",
-                        Math.Clamp(current + totalIntoxChange, 0f, IntoxicationMax)
+                        Math.Clamp(
+                            current + totalIntoxChange,
+                            0f,
+                            uncapped ? float.MaxValue : IntoxicationMax
+                        )
                     );
                 }
                 if (Math.Abs(totalPsychChange) > float.Epsilon)
@@ -194,7 +199,11 @@ namespace Alchemy
                     float current = playerEntity.WatchedAttributes.GetFloat("psychedelic");
                     playerEntity.WatchedAttributes.SetFloat(
                         "psychedelic",
-                        Math.Clamp(current + totalPsychChange, 0f, PsychedelicMax)
+                        Math.Clamp(
+                            current + totalPsychChange,
+                            0f,
+                            uncapped ? float.MaxValue : PsychedelicMax
+                        )
                     );
                 }
                 if (Math.Abs(totalSatChange) > float.Epsilon)
