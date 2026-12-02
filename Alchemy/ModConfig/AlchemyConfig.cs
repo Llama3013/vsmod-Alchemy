@@ -324,15 +324,15 @@ namespace Alchemy
         public bool AllowThrowingSpeed { get; set; } = false;
         public bool AllowThrowingVitality { get; set; } = false;
         public bool AllowThrowingRecall { get; set; } = false;
-        public bool AllowThrowingGlow { get; set; } = false;
-        public bool AllowThrowingWaterBreathe { get; set; } = false;
+        public bool AllowThrowingGlow { get; set; } = true;
+        public bool AllowThrowingWaterBreathe { get; set; } = true;
         public bool AllowThrowingColdResist { get; set; } = false;
         public bool AllowThrowingNutrition { get; set; } = false;
         public bool AllowThrowingTemporal { get; set; } = false;
         public bool AllowThrowingReshape { get; set; } = false;
         public bool AllowThrowingGrow { get; set; } = false;
         public bool AllowThrowingShrink { get; set; } = false;
-        public bool AllowThrowingFall { get; set; } = false;
+        public bool AllowThrowingFall { get; set; } = true;
         public bool AllowThrowingClimb { get; set; } = false;
         public bool AllowThrowingFlight { get; set; } = false;
 
@@ -351,15 +351,15 @@ namespace Alchemy
         public bool AllowCoatingSpeed { get; set; } = false;
         public bool AllowCoatingVitality { get; set; } = false;
         public bool AllowCoatingRecall { get; set; } = false;
-        public bool AllowCoatingGlow { get; set; } = false;
-        public bool AllowCoatingWaterBreathe { get; set; } = false;
+        public bool AllowCoatingGlow { get; set; } = true;
+        public bool AllowCoatingWaterBreathe { get; set; } = true;
         public bool AllowCoatingColdResist { get; set; } = false;
         public bool AllowCoatingNutrition { get; set; } = false;
         public bool AllowCoatingTemporal { get; set; } = false;
         public bool AllowCoatingReshape { get; set; } = false;
         public bool AllowCoatingGrow { get; set; } = false;
         public bool AllowCoatingShrink { get; set; } = false;
-        public bool AllowCoatingFall { get; set; } = false;
+        public bool AllowCoatingFall { get; set; } = true;
         public bool AllowCoatingClimb { get; set; } = false;
         public bool AllowCoatingFlight { get; set; } = false;
 

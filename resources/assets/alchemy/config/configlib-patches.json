@@ -5307,14 +5307,14 @@
         "ingui": "alchemy:AllowCoatingGlow",
         "weight": 4.432,
         "comment": "alchemy:AllowCoatingGlow-Comment",
-        "default": false
+        "default": true
       },
       "ALLOWCOATINGWATERBREATHE": {
         "name": "AllowCoatingWaterBreathe",
         "ingui": "alchemy:AllowCoatingWaterBreathe",
         "weight": 4.433,
         "comment": "alchemy:AllowCoatingWaterBreathe-Comment",
-        "default": false
+        "default": true
       },
       "ALLOWCOATINGCOLDRESIST": {
         "name": "AllowCoatingColdResist",
@@ -5363,7 +5363,7 @@
         "ingui": "alchemy:AllowCoatingFall",
         "weight": 4.44,
         "comment": "alchemy:AllowCoatingFall-Comment",
-        "default": false
+        "default": true
       },
       "ALLOWCOATINGCLIMB": {
         "name": "AllowCoatingClimb",
@@ -5489,14 +5489,14 @@
         "ingui": "alchemy:AllowThrowingGlow",
         "weight": 4.466,
         "comment": "alchemy:AllowThrowingGlow-Comment",
-        "default": false
+        "default": true
       },
       "ALLOWTHROWINGWATERBREATHE": {
         "name": "AllowThrowingWaterBreathe",
         "ingui": "alchemy:AllowThrowingWaterBreathe",
         "weight": 4.467,
         "comment": "alchemy:AllowThrowingWaterBreathe-Comment",
-        "default": false
+        "default": true
       },
       "ALLOWTHROWINGCOLDRESIST": {
         "name": "AllowThrowingColdResist",
@@ -5545,7 +5545,7 @@
         "ingui": "alchemy:AllowThrowingFall",
         "weight": 4.474,
         "comment": "alchemy:AllowThrowingFall-Comment",
-        "default": false
+        "default": true
       },
       "ALLOWTHROWINGCLIMB": {
         "name": "AllowThrowingClimb",
