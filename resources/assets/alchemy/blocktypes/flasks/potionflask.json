@@ -96,6 +96,7 @@
   "textures": { "glass": { "base": "game:block/glass/{colour}" } },
   "resistance": 0.75,
   "maxStackSize": 16,
+  "liquidSelectable": 1,
   "sounds": { "walk": "game:walk/ice", "place": "game:player/buildhigh", "break": "game:block/glass", "hit": "game:block/glass" },
   "lightAbsorption": 0,
   "sideopaque": { "all": false },
